@@ -20,14 +20,12 @@ const About = () => {
 
         <div className="about-right">
           <div className="about-para">
-           <p>I am a Frontend Developer passionate about building clean, responsive, and user-friendly web interfaces.</p>
- <p>I work with HTML, CSS, JavaScript, and React to convert designs into real-world applications.</p>
- <p>
-I enjoy integrating APIs, handling dynamic data, and continuously improving my skills by building practical projects.
-Currently, I am looking for opportunities where I can contribute and grow as a frontend developer.
-</p>
-
-         
+            <p>I am a Full Stack Developer passionate about building clean, responsive, and user-friendly web applications from the interface to the database.</p>
+            <p>I work with HTML, CSS, JavaScript, and React on the frontend, and Node.js, Express, and MongoDB/MySQL on the backend to build complete, real-world applications.</p>
+            <p>
+              I enjoy designing REST APIs, integrating them with React interfaces, and continuously improving my skills by building practical projects like a trading backtesting engine and an exam seat allocator.
+              Currently, I am looking for opportunities where I can contribute and grow as a full stack developer.
+            </p>
           </div>
 
           <div className="about-skills">
@@ -37,26 +35,38 @@ Currently, I am looking for opportunities where I can contribute and grow as a f
             </div>
 
             <div className="about-skill">
+              <p>JavaScript</p>
+              <hr style={{ width: "50%" }} />
+            </div>
+
+            <div className="about-skill">
               <p>React JS</p>
               <hr style={{ width: "60%" }} />
             </div>
 
             <div className="about-skill">
-              <p>JavaScript</p>
+              <p>Next JS</p>
               <hr style={{ width: "40%" }} />
             </div>
 
             <div className="about-skill">
-              <p>Next JS</p>
-              <hr style={{ width: "60%" }} />
+              <p>Node.js & Express</p>
+              <hr style={{ width: "55%" }} />
             </div>
+
             <div className="about-skill">
-              <p>Java</p>
-              <hr style={{ width: "70%" }} />
+              <p>MongoDB</p>
+              <hr style={{ width: "55%" }} />
             </div>
+
             <div className="about-skill">
               <p>MySQL</p>
               <hr style={{ width: "80%" }} />
+            </div>
+
+            <div className="about-skill">
+              <p>Java</p>
+              <hr style={{ width: "70%" }} />
             </div>
           </div>
         </div>
@@ -71,15 +81,15 @@ Currently, I am looking for opportunities where I can contribute and grow as a f
         <hr />
 
         <div className="about-achievement">
-          <h1>Hands-on experience</h1>
-          <p >with React & JavaScript</p>
+          <h1>Full Stack</h1>
+          <p>with React, Node.js & databases</p>
         </div>
 
         <hr />
 
         <div className="about-achievement">
           <h1>Learning</h1>
-          <p> through real-world practice projects</p>
+          <p>through real-world practice projects</p>
         </div>
       </div>
 

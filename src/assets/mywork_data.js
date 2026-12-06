@@ -1,5 +1,7 @@
 import project from '../assets/project.png';
 import examAllocator from '../assets/exam_allocator.png';
+import trading_img from './trading_project.png';
+import ai_img from './ai_image_preview.svg';
 
 const mywork_data = [
   {
@@ -30,6 +32,33 @@ const mywork_data = [
     tech: "Node.js, Express, PDFKit, JavaScript (ES6)",
     github: "https://github.com/Pooja970-web/-Exam-seat-invigilation-allocator-",
     demo: "https://exam-seat-allocator.onrender.com"
+  },
+  {
+    w_img: trading_img,
+    w_name: "Trading Strategy Backtesting Engine 📈 MERN + CLI",
+
+    w_desc: [
+      "Backtests an SMA crossover strategy on 1-minute OHLCV data with no look-ahead bias",
+      "Handles position sizing, 0.1% fees, and 2% stop loss / 4% take profit, including price gaps",
+      "Reports net P&L, win rate, max drawdown and equity curve",
+      "Compares parameter presets, supports CSV upload, and includes unit tests and a CLI mode"
+    ],
+
+    tech: "Node.js, Express, React, Vite, Tailwind CSS, MongoDB, Recharts",
+    github: "https://github.com/Pooja970-web/trading-backtesting-engine"
+  },
+  {
+    w_img: ai_img,
+    w_name: "AI Image Generator 🎨 Text-to-Image App",
+
+    w_desc: [
+      "Generates images from text prompts",
+      "Responsive interface with loading and error states",
+      "Built with React 19 and Vite"
+    ],
+
+    tech: "React, Vite, JavaScript (ES6)",
+    github: "https://github.com/Pooja970-web/ai-imageGenerator"
   }
 ];
 
