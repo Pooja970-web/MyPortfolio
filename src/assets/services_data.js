@@ -13,27 +13,27 @@ const Services_Data = [
   },
   {
     s_no: "03",
-    s_name: "JavaScript (ES6+)",
+    s_name: "Backend Development",
     s_desc:
-      "Writing clean and efficient JavaScript code, handling events, API responses, and dynamic UI updates.",
+      "Building server-side applications with Node.js and Express, handling routing, middleware, validation, and business logic.",
   },
   {
     s_no: "04",
-    s_name: "API Integration",
+    s_name: "REST API Development",
     s_desc:
-      "Integrating REST APIs to fetch and display real-time data with proper loading and error handling.",
+      "Designing REST APIs and integrating them with React frontends, with proper loading and error handling.",
   },
   {
     s_no: "05",
-    s_name: "Responsive Design",
+    s_name: "Database Management",
     s_desc:
-      "Creating mobile-friendly layouts using CSS, Flexbox, Grid, and Bootstrap for all screen sizes.",
+      "Designing schemas and working with MongoDB and MySQL to store, query, and manage application data.",
   },
   {
     s_no: "06",
     s_name: "Tools & Workflow",
     s_desc:
-      "Using Git, GitHub, Vite, and VS Code for efficient development and version control.",
+      "Using Git, GitHub, Vite, Postman, and VS Code for efficient development, testing, and version control.",
   },
 ];
 

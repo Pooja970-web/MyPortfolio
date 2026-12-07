@@ -2,8 +2,24 @@ import project from '../assets/project.png';
 import examAllocator from '../assets/exam_allocator.png';
 import trading_img from './trading_project.png';
 import ai_img from './ai_image_preview.svg';
+import shopnest_img from './shopnest_home.png';
 
 const mywork_data = [
+  {
+    w_img: shopnest_img,
+    w_name: "ShopNest 🛒 Full-Stack MERN E-Commerce App",
+
+    w_desc: [
+      "Full-stack e-commerce app with product listing, search, shopping cart, user login and profile pages",
+      "Built REST APIs using Node.js and Express with product data modeled in MongoDB using Mongoose",
+      "Responsive React frontend with a dark UI and reusable components",
+      "Deployed with MongoDB Atlas (database), Render (backend) and Netlify (frontend)"
+    ],
+
+    tech: "React, Node.js, Express, MongoDB, Mongoose, REST API",
+    github: "https://github.com/Pooja970-web/ShopNest",
+    demo: "https://superb-pavlova-6f6b5b.netlify.app"
+  },
   {
     w_img: project,
     w_name: "NewsMag 🌍 World News Web App",
